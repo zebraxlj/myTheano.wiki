@@ -22,7 +22,7 @@ SciPy (~3m):
     echo -e "\n[blas]\nldflags = -lopenblas\n" >> ~/.theanorc
 
 BLAS (~1m): i5-4200U 1.6GHz 2.3GHz    
-    python \`python -c "import os, theano; print os.path.dirname(theano.__file__)"`/misc/check_blas.py`
+    python \`python -c "import os, theano; print os.path.dirname(theano.__file__)"\`/misc/check_blas.py
 
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
     sudo pip install Theano
