@@ -1,3 +1,4 @@
+## Installing
     sudo apt-get install gfortran
     sudo apt-get install python-numpy python-scipy python-dev python-pip python-nose g++ 
     sudo pip install --upgrade numpy
@@ -29,3 +30,11 @@ BLAS (~1m): i5-4200U 1.6GHz 2.3GHz
 
 Theano (~2.5h):    
 `python -c "import theano; theano.test()"`
+
+
+## Updating
+If you followed these installation instructions, you can execute this command to update only Theano:    
+    sudo pip install --upgrade --no-deps theano
+
+If you want to also installed NumPy/SciPy with pip instead of the system package, you can run this:    
+    sudo pip install --upgrade theano
