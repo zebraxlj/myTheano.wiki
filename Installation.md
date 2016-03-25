@@ -27,5 +27,5 @@ BLAS (~1m): i5-4200U 1.6GHz 2.3GHz
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
     sudo pip install Theano
 
-Theano (~2.5h):
+Theano (~2.5h):    
 `python -c "import theano; theano.test()"`
