@@ -21,6 +21,6 @@ SciPy (~3m): `python -c "import scipy; scipy.test()"`
 
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
     sudo pip install Theano
-`python -c "import theano; theano.test()"`
 
 Theano (~2.5h): 
+`python -c "import theano; theano.test()"`
