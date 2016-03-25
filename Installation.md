@@ -3,8 +3,11 @@
     sudo pip install --upgrade numpy
     sudo pip install --upgrade scipy
 
-NumPy (~30s): `python -c "import numpy; numpy.test()"`.
-SciPy (~3m): `python -c "import scipy; scipy.test()"`
+NumPy (~30s):   
+`python -c "import numpy; numpy.test()"`   
+
+SciPy (~3m):   
+`python -c "import scipy; scipy.test()"`    
 
     # remove openblas if you installed it
     sudo apt-get remove libopenblas-base
@@ -18,7 +21,7 @@ SciPy (~3m): `python -c "import scipy; scipy.test()"`
     # Each Theano user on that computer should run that line.
     echo -e "\n[blas]\nldflags = -lopenblas\n" >> ~/.theanorc
 
-BLAS (~1m): i5-4200U 1.6GHz 2.3GHz
+BLAS (~1m): i5-4200U 1.6GHz 2.3GHz    
     python `python -c "import os, theano; print os.path.dirname(theano.__file__)"`/misc/check_blas.py`
 
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
