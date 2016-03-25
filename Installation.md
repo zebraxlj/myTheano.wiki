@@ -3,8 +3,7 @@
     sudo pip install --upgrade numpy
     sudo pip install --upgrade scipy
 
-NumPy (~30s): `python -c "import numpy; numpy.test()"`
-
+NumPy (~30s): `python -c "import numpy; numpy.test()"`.
 SciPy (~3m): `python -c "import scipy; scipy.test()"`
 
     # remove openblas if you installed it
