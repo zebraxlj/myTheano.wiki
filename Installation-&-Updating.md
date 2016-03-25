@@ -33,8 +33,8 @@ Theano (~2.5h):
 
 
 ## Updating
-If you followed these installation instructions, you can execute this command to update only Theano:    
-    sudo pip install --upgrade --no-deps theano
+update only Theano:    
+`sudo pip install --upgrade --no-deps theano`
 
 If you want to also installed NumPy/SciPy with pip instead of the system package, you can run this:    
-    sudo pip install --upgrade theano
+`sudo pip install --upgrade theano`
