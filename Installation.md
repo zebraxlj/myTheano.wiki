@@ -19,6 +19,8 @@ SciPy (~3m): `python -c "import scipy; scipy.test()"`
     # Each Theano user on that computer should run that line.
     echo -e "\n[blas]\nldflags = -lopenblas\n" >> ~/.theanorc
 
+    python `python -c "import os, theano; print os.path.dirname(theano.__file__)"`/misc/check_blas.py
+
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
     sudo pip install Theano
 
