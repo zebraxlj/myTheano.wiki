@@ -4,8 +4,8 @@
     sudo pip install --upgrade scipy
 
 NumPy (~30s): python -c "import numpy; numpy.test()"
-SciPy (~1m): python -c "import scipy; scipy.test()"
-Theano (~30m): python -c "import theano; theano.test()"
+
+SciPy (~3m): python -c "import scipy; scipy.test()"
 
     # remove openblas if you installed it
     sudo apt-get remove libopenblas-base
@@ -21,3 +21,5 @@ Theano (~30m): python -c "import theano; theano.test()"
 
     sudo apt-get install python-dev python-pip python-nose g++ libopenblas-dev git
     sudo pip install Theano
+
+Theano (~2.5h): python -c "import theano; theano.test()"
