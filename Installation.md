@@ -3,6 +3,10 @@
     sudo pip install --upgrade numpy
     sudo pip install --upgrade scipy
 
+NumPy (~30s): python -c "import numpy; numpy.test()"
+SciPy (~1m): python -c "import scipy; scipy.test()"
+Theano (~30m): python -c "import theano; theano.test()"
+
     # remove openblas if you installed it
     sudo apt-get remove libopenblas-base
     # Download the development version of OpenBLAS
